@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../PM.Core/PM.Core.csproj" />
+  <Project Path="../PM.DataBase/PM.DataBase.csproj" />
+  <Project Path="../PM.Models/PM.Models.csproj" />
+  <Project Path="ProductionMonitor.csproj" />
+</Solution>
